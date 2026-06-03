@@ -14,43 +14,26 @@ interface ProjectData {
 }
 
 const PROJECTS: ProjectData[] = [
-    {
-        number: '01',
-        category: 'Personal',
-        name: 'Forge',
-        liveUrl: 'https://forge-pink-seven.vercel.app/',
-        col1Image1: '/Forge.png',
-        col1Image2: '/Forge1.png',
-        col2Image: '/Forge2.png',
-      },
   {
-      number: '02',
-      category: 'Personal',
-      name: 'LawLab',
-      liveUrl: 'https://lawlab-self.vercel.app',
-      col1Image1: '/lawlab.png',
-      col1Image2: '/lawlab1.png',
-      col2Image: '/lawlab2.png',
-    },
-  {
-    number: '03',
-    category: 'Personal · GenAI',
-    name: 'ResumeIQ',
-    liveUrl: 'https://resumeiq-harsh.vercel.app/',
-    col1Image1: '/resumeiq-hero.png',
-    col1Image2: '/resumeiq-feedback.png',
-    col2Image: '/resumeiq-score.png',
+    number: '01',
+    category: 'AI · Full Stack',
+    name: 'Fitness AI Platform',
+    liveUrl: 'https://github.com/suryateja2923/INFOSYS',
+    col1Image1: '/Fitness4.jpeg',
+    col1Image2: '/Fitness5.jpeg',
+    col2Image: '/Fitness3.jpeg',
   },
   {
-    number: '04',
-    category: 'Personal · Design',
-    name: 'Notch',
-    liveUrl: 'https://notch-zeta.vercel.app/',
-    col1Image1: '/notch-hero.png',
-    col1Image2: '/notch-pricing.png',
-    col2Image: '/notch-mockup.png',
+    number: '02',
+    category: 'AI Assistant · Hackathon Winner',
+    name: 'AETHERON',
+    liveUrl: 'https://github.com/suryateja2923/kits',
+    col1Image1: '/Virtual-Assistant1.png',
+    col1Image2: '/Virtual-Assistant2.png',
+    col2Image: '/Virtual-Assistant3.png',
   },
 ];
+
 
 interface ProjectCardProps {
   project: ProjectData;

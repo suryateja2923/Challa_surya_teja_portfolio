@@ -12,27 +12,26 @@ const CONTACT_METHODS: ContactMethod[] = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'goyalharsh642@gmail.com',
-    href: 'mailto:goyalharsh642@gmail.com',
+    value: 'chsuryachowdary12@gmail.com',
+    href: 'mailto:chsuryachowdary12@gmail.com',
   },
   {
     icon: MessageCircle,
     label: 'WhatsApp',
-    value: '+91 81682 94032',
-    // wa.me requires digits only — no +, no spaces, no hyphens
-    href: 'https://wa.me/918168294032',
+    value: '+91 93983 51807',
+    href: 'https://wa.me/919398351807',
   },
   {
     icon: Linkedin,
     label: 'LinkedIn',
-    value: 'in/harsh-goyal-7900b2256',
-    href: 'https://www.linkedin.com/in/harsh-goyal-7900b2256/',
+    value: 'in/ch-surya-4655b4325',
+    href: 'https://www.linkedin.com/in/ch-surya-4655b4325',
   },
   {
     icon: Github,
     label: 'GitHub',
-    value: '@harshgoyal27',
-    href: 'https://github.com/harshgoyal27',
+    value: '@suryateja2923',
+    href: 'https://github.com/suryateja2923',
   },
 ];
 
@@ -62,7 +61,7 @@ const ContactSection = () => {
       </FadeIn>
 
       {/* Contact cards */}
-          <div className="mx-auto grid max-w-5xl grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 md:gap-6">
+      <div className="mx-auto grid max-w-5xl grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 md:gap-6">
         {CONTACT_METHODS.map((method, i) => {
           const Icon = method.icon;
           const isExternal = method.href.startsWith('http');
@@ -83,6 +82,7 @@ const ContactSection = () => {
                       strokeWidth={1.5}
                     />
                   </div>
+
                   <ArrowUpRight
                     className="text-[#D7E2EA]/40 transition-all duration-300 group-hover:text-[#D7E2EA] group-hover:rotate-12"
                     size={22}
@@ -97,6 +97,7 @@ const ContactSection = () => {
                   >
                     {method.label}
                   </span>
+
                   <span
                     className="font-medium text-[#D7E2EA] break-all"
                     style={{ fontSize: 'clamp(1rem, 1.8vw, 1.4rem)' }}
@@ -117,13 +118,14 @@ const ContactSection = () => {
             className="font-light uppercase tracking-widest text-[#D7E2EA]/50"
             style={{ fontSize: 'clamp(0.7rem, 1.1vw, 0.9rem)' }}
           >
-            © 2026 Harsh Goyal
+            © 2026 Challa Surya Teja
           </span>
+
           <span
             className="font-light uppercase tracking-widest text-[#D7E2EA]/50"
             style={{ fontSize: 'clamp(0.7rem, 1.1vw, 0.9rem)' }}
           >
-            Designed & built in Delhi
+            Designed & built in Andhra Pradesh, India
           </span>
         </div>
       </FadeIn>

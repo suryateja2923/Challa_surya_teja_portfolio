@@ -142,9 +142,9 @@ const HeroSection = () => {
             <FadeIn delay={0.5} y={40}>
               <h1
                 className="font-black uppercase leading-[0.88] tracking-tight text-white"
-                style={{ fontSize: 'clamp(3rem, 12vw, 10.5rem)' }}
+                style={{ fontSize: 'clamp(2.5rem, 10vw, 10rem)' }}
               >
-                Harsh<br />Goyal
+                CHALLA<br />SURYA<br />TEJA
               </h1>
             </FadeIn>
 

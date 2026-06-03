@@ -1,36 +1,35 @@
 import FadeIn from './FadeIn';
 
-
 const SERVICES = [
   {
     number: '01',
-    title: 'UI/UX Design',
+    title: 'AI-Powered Application Development',
     description:
-      'Designing clean, intuitive interfaces that prioritise user flow, hierarchy, and visual clarity — turning ideas into experiences people actually enjoy using.',
+      'Building intelligent applications powered by Artificial Intelligence and Machine Learning to deliver personalized user experiences, automation, and smart decision-making.',
   },
   {
     number: '02',
-    title: 'Front-end Development',
+    title: 'Full Stack Web Development',
     description:
-      'Building responsive, performant web apps with React, TypeScript, and Tailwind — pixel-perfect on every screen, deployed seamlessly on Vercel.',
+      'Developing scalable and responsive web applications using React.js, FastAPI, JavaScript, and modern development practices to create seamless user experiences.',
   },
   {
     number: '03',
-    title: 'GenAI Integration',
+    title: 'Frontend Development',
     description:
-      'Wiring large language models into real products via Gemini, Claude, and OpenAI APIs — from resume reviewers to AI tutors and beyond.',
+      'Creating clean, responsive, and user-friendly interfaces with React.js, HTML, CSS, and modern UI principles to ensure excellent usability across all devices.',
   },
   {
     number: '04',
-    title: 'Prompt Engineering & LLM Automation',
+    title: 'REST API Development',
     description:
-      'Crafting reliable prompts and automation flows that turn LLMs into production-grade tools for content, analysis, and decision support.',
+      'Designing and implementing efficient backend services and REST APIs using FastAPI and Python, enabling secure and scalable communication between systems.',
   },
   {
     number: '05',
-    title: 'Data Analysis & Visualization',
+    title: 'AI & Machine Learning Solutions',
     description:
-      'Exploring datasets with Python (Pandas, NumPy, Seaborn) and Power BI — turning raw numbers into clear insights and dashboards stakeholders can act on.',
+      'Applying Machine Learning, Natural Language Processing, and AI technologies to build intelligent systems such as virtual assistants, recommendation engines, and automation tools.',
   },
 ];
 
@@ -76,6 +75,7 @@ const ServicesSection = () => {
                   {service.title}
                   <span className="absolute left-0 -bottom-1 h-px w-0 bg-[#0C0C0C]/60 transition-all duration-500 group-hover:w-full" />
                 </h3>
+
                 <p
                   className="font-light leading-relaxed text-[#0C0C0C] max-w-2xl"
                   style={{
