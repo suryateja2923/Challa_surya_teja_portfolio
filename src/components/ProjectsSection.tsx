@@ -27,7 +27,7 @@ const PROJECTS: ProjectData[] = [
     number: '02',
     category: 'AI Assistant · Hackathon Winner',
     name: 'AETHERON',
-    liveUrl: 'https://github.com/suryateja2923/kits',
+    liveUrl: 'https://github.com/suryateja2923/kits_AETHERON_hakthon',
     col1Image1: '/Virtual-Assistant1.png',
     col1Image2: '/Virtual-Assistant2.png',
     col2Image: '/Virtual-Assistant3.png',
