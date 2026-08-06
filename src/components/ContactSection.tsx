@@ -24,8 +24,8 @@ const CONTACT_METHODS: ContactMethod[] = [
   {
     icon: Linkedin,
     label: 'LinkedIn',
-    value: 'in/ch-surya-4655b4325',
-    href: 'www.linkedin.com/in/challa-surya-teja',
+    value: 'in/challa-surya-teja',
+    href: 'https://www.linkedin.com/in/challa-surya-teja',
   },
   {
     icon: Github,
